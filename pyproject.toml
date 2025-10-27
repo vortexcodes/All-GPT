@@ -1,0 +1,17 @@
+[project]
+name = "all-gpt"
+version = "0.1.0"
+description = "Prototype prompt router that selects AI models based on requested features."
+authors = [{ name = "All-GPT Team" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"
